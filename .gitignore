@@ -1,8 +1,44 @@
+# Python
 __pycache__/
 *.pyc
-.env
+*.pyo
+*.pyd
+*.env
+
+# Virtual environment
 venv/
+env/
+.venv/
+
+# IDE
 .vscode/
+.idea/
+
+# Logs
 *.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Machine Learning / Face Recognition models (VERY IMPORTANT)
+*.h5
+*.pkl
+*.joblib
+*.onnx
+
+# Dataset (if you collected face images locally)
 dataset/
-models/
+faces/
+training_images/
+
+# Raspberry Pi / hardware config files (if sensitive)
+config.json
+secrets.json
+
+# Temporary files
+tmp/
+temp/
+
+# Output files
+output/
